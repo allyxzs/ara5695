@@ -1,0 +1,10 @@
+name: ara5695
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Emergency Kit & Family Plan Planner — Local emergency kit & family plan planner with goals, tasks, deadlines and on-device reminders (ARA 5695, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5695:
+    main: src/main.cr
